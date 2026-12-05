@@ -6,7 +6,7 @@
 - 💬 Ask me about **JavaScript, TypeScript, Python**
 - 🎯 Open to SDE internships — Summer 2027
 - 📍 Based in Indore, India
-- 📫 Reach me at **luffy@example.com**
+- 📫 Reach me at **rishabhjain1606@gmail.com**
 
 ## Tech stack
 
